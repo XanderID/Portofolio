@@ -1,0 +1,165 @@
+{
+  "experiences": [
+    {
+      "company": "PT. Garena Indonesia",
+      "duration": {
+        "en": "2 yrs 9 mos",
+        "id": "2 thn 9 bln"
+      },
+      "location": {
+        "en": "Indonesia · Remote",
+        "id": "Indonesia · Remote"
+      },
+      "isCurrent": true,
+      "roles": [
+        {
+          "title": "Backend Engineer Intern",
+          "employmentType": {
+            "en": "Internship",
+            "id": "Magang"
+          },
+          "isInternship": true,
+          "isCurrent": true,
+          "period": {
+            "en": "Oct 2026 - Present · 3 mos",
+            "id": "Okt 2026 - Sekarang · 3 bln"
+          },
+          "summary": {
+            "en": "Developing and maintaining web-based platforms and digital solutions for the Free Fire Community ecosystem at PT. Garena Indonesia.",
+            "id": "Mengembangkan dan memelihara platform berbasis web serta solusi digital untuk ekosistem Komunitas Free Fire di PT. Garena Indonesia."
+          },
+          "responsibilities": {
+            "en": [
+              "Design, develop, and maintain websites and web-based tools to support Free Fire community operations.",
+              "Build digital platforms used by Community Builders and Regional Community teams across different regions.",
+              "Develop features that streamline community management, coordination, and event operations.",
+              "Collaborate with internal teams and community stakeholders to deliver scalable and user-friendly solutions.",
+              "Support the development of technology-driven initiatives to improve the overall community experience."
+            ],
+            "id": [
+              "Merancang, mengembangkan, dan memelihara situs web serta tools berbasis web untuk mendukung operasional komunitas Free Fire.",
+              "Membangun platform digital yang digunakan oleh tim Community Builders dan Regional Community di berbagai wilayah.",
+              "Mengembangkan fitur yang mempermudah pengelolaan komunitas, koordinasi, dan operasional acara.",
+              "Berkolaborasi dengan tim internal dan pemangku kepentingan komunitas untuk menghadirkan solusi yang skalabel dan ramah pengguna.",
+              "Mendukung pengembangan inisiatif berbasis teknologi untuk meningkatkan pengalaman komunitas secara keseluruhan."
+            ]
+          },
+          "skills": ["TypeScript", "Web Development"]
+        },
+        {
+          "title": "Core Moderator",
+          "employmentType": {
+            "en": "Part-time",
+            "id": "Paruh Waktu"
+          },
+          "isInternship": false,
+          "isCurrent": true,
+          "period": {
+            "en": "Apr 2024 - Present · 2 yrs 9 mos",
+            "id": "Apr 2024 - Sekarang · 2 thn 9 bln"
+          },
+          "summary": {
+            "en": "Active in managing and maintaining the official Free Fire Discord server, ensuring a friendly, orderly, and informative space for thousands of members.",
+            "id": "Aktif mengelola dan menjaga server Discord resmi Free Fire agar tetap ramah, tertib, dan informatif bagi ribuan anggota."
+          },
+          "responsibilities": {
+            "en": [
+              "Enforce community guidelines by monitoring chat, issuing warnings, and taking moderation actions to keep conversations respectful and on-topic.",
+              "Organize and host events such as quizzes, giveaways, and in-server mini-tournaments to boost member engagement and excitement.",
+              "Serve as a go-to contact for members by answering questions, troubleshooting technical issues (voice channels, role assignments), and onboarding new users.",
+              "Coordinate with developers and administrators to propose new bot features, update informational channels, and refine server policies based on community needs.",
+              "Analyze member feedback and activity trends by collecting input, tracking server metrics, and producing monthly reports to improve overall community experience."
+            ],
+            "id": [
+              "Menegakkan pedoman komunitas dengan memantau percakapan, memberikan peringatan, dan melakukan moderasi agar diskusi tetap sopan serta sesuai topik.",
+              "Menyelenggarakan dan memandu acara seperti kuis, giveaway, dan mini-turnamen di server untuk meningkatkan keterlibatan anggota.",
+              "Menjadi kontak utama bagi anggota untuk menjawab pertanyaan, membantu kendala teknis (voice channel, pembagian role), serta membimbing pengguna baru.",
+              "Berkoordinasi dengan developer dan administrator untuk mengusulkan fitur bot baru, memperbarui kanal informasi, dan menyempurnakan kebijakan server.",
+              "Menganalisis masukan anggota dan tren aktivitas melalui pelacakan metrik server serta menyusun laporan bulanan untuk meningkatkan pengalaman komunitas."
+            ]
+          },
+          "skills": ["Online Community Moderation"]
+        }
+      ]
+    },
+    {
+      "company": "Badan Narkotika Nasional Republik Indonesia",
+      "duration": {
+        "en": "5 mos",
+        "id": "5 bln"
+      },
+      "location": {
+        "en": "Sukabumi Regency · On-site",
+        "id": "Kab. Sukabumi · On-site"
+      },
+      "isCurrent": false,
+      "roles": [
+        {
+          "title": "Student Intern",
+          "employmentType": {
+            "en": "Internship",
+            "id": "Magang"
+          },
+          "isInternship": true,
+          "isCurrent": false,
+          "period": {
+            "en": "May 2024 - Sep 2024 · 5 mos",
+            "id": "Mei 2024 - Sep 2024 · 5 bln"
+          },
+          "summary": {
+            "en": "Immersed in a professional government setting to conduct over 5 urine screenings, compile daily data reports, and support P4GN community outreach and other social activities.",
+            "id": "Terlibat langsung di lingkungan instansi pemerintah untuk melaksanakan lebih dari 5 skrining urin, menyusun laporan data harian, serta mendukung sosialisasi P4GN dan kegiatan sosial."
+          },
+          "responsibilities": {
+            "en": [
+              "Conducted 5+ urine screenings under strict SOPs, ensuring accuracy and confidentiality in sample handling.",
+              "Assisted in P4GN outreach, helping deliver narcotics-prevention workshops to schools and local communities.",
+              "Supported additional social initiatives, contributing to community events and awareness campaigns beyond core duties.",
+              "Prepared and presented concise reports using MS Office to summarize test outcomes and inform regional prevention strategies."
+            ],
+            "id": [
+              "Melaksanakan 5+ skrining urin sesuai SOP yang ketat dengan menjaga akurasi dan kerahasiaan penanganan sampel.",
+              "Membantu kegiatan sosialisasi P4GN dengan menyampaikan edukasi pencegahan narkotika di sekolah dan masyarakat sekitar.",
+              "Mendukung berbagai inisiatif sosial dan kampanye kesadaran masyarakat di luar tugas utama.",
+              "Menyusun dan mempresentasikan laporan ringkas menggunakan MS Office untuk merangkum hasil uji guna mendukung strategi pencegahan daerah."
+            ]
+          },
+          "skills": ["Work-based Learning"]
+        }
+      ]
+    }
+  ],
+  "education": [
+    {
+      "institution": "Universitas Muhammadiyah Sukabumi",
+      "degree": {
+        "en": "Bachelor of Computer Science, Computer Science",
+        "id": "S1 Ilmu Komputer, Computer Science"
+      },
+      "period": {
+        "en": "Sep 2025 – Jul 2029",
+        "id": "Sep 2025 – Jul 2029"
+      },
+      "isCurrent": true,
+      "description": {
+        "en": "Undergraduate student in Informatics focusing on software development, data structures, and computer systems. Passionate about technology, problem-solving, and building impactful digital solutions.",
+        "id": "Mahasiswa S1 Informatika yang berfokus pada pengembangan perangkat lunak, struktur data, dan sistem komputer. Bersemangat dalam teknologi, pemecahan masalah, dan membangun solusi digital yang berdampak."
+      },
+      "skills": []
+    },
+    {
+      "institution": "SMK Negeri Pertanian 1 Sukaraja",
+      "degree": {
+        "en": "High School Diploma, Computer Networking Technology",
+        "id": "SMK, Teknik Komputer dan Jaringan"
+      },
+      "period": {
+        "en": "Jul 2022 – May 2025",
+        "id": "Jul 2022 – Mei 2025"
+      },
+      "isCurrent": false,
+      "grade": "92",
+      "skills": ["Computer Networking Technology"]
+    }
+  ]
+}

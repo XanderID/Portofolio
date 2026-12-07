@@ -80,11 +80,10 @@
       "en": "This is a <i>port</i> of the `qris-dynamicify` (TypeScript) library to the <strong>PHP</strong> language. This library was created so that the Static to Dynamic QRIS conversion functionality can be easily implemented within popular PHP frameworks like <strong>Laravel</strong> and <strong>CodeIgniter</strong>.",
       "id": "Ini adalah *porting* dari library `qris-dynamicify` (TypeScript) ke bahasa <strong>PHP</strong>. Library ini dibuat agar fungsionalitas konversi QRIS Statis ke Dinamis dapat dengan mudah diimplementasikan di dalam *framework* PHP populer seperti <strong>Laravel</strong> dan <strong>CodeIgniter</strong>."
     },
-    "tech": ["TypeScript"],
+    "tech": ["PHP", "Composer"],
     "image": "/images/projects/qris-dynamicify.webp",
     "screenshot": [],
-    "repo": "https://github.com/XanderID/qris-dynamicify",
-    "demo": "https://xanderid.github.io/qris-dynamicify/"
+    "repo": "https://github.com/XanderID/qris-dynamicify-php"
   },
   {
     "title": "XWapp",
